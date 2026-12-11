@@ -115,7 +115,7 @@ func TestCafeSearch(t *testing.T) {
 		assert.Equal(t, v.wantCount, len(cafes))
 
 		for _, name := range cafes {
-			assert.True(t, strings.Contains(strings.ToLower(name), strings.ToLower(v.search)))
+			assert.Contains(t, strings.ToLower(name), strings.ToLower(v.search))
 		}
 	}
 }
